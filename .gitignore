@@ -1,0 +1,12 @@
+# Scrapers and temp modules
+scraper/
+node_modules/
+temp_cookies*
+
+# Temporary scraped contents
+raw_share.html
+scraped_conversation.html
+scraped_conversation.txt
+full_user_request.txt
+*.hex
+*.json
