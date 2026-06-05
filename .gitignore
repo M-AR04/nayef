@@ -10,3 +10,5 @@ scraped_conversation.txt
 full_user_request.txt
 *.hex
 *.json
+!vercel.json
+
